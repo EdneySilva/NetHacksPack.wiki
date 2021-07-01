@@ -16,7 +16,7 @@ If you liked the project or if NetHacksPack helped you, please give a star ;)
 ### .NET NetHacksPack.Core
 ---
 Here we have the core structures used by the Packages
-```
+```ps
 dotnet add package NetHacksPack.Core
 ```
 ---
