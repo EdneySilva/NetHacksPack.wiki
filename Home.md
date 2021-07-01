@@ -42,7 +42,7 @@ dotnet add package NetHacksPack.Data.Linq.EF
 ---
 This package contains definitions for abstractions that can be usefull to create background hosts (also know as windows|linux - services).
 
-See the [official documentation](https://github.com/EdneySilva/NetHacksPack/wiki/.NET-NetHacksPack.Data.Linq.EF)
+See the [official documentation](https://github.com/EdneySilva/NetHacksPack/wiki/NetHacksPack.Hosting.Abstractions)
 ```
 dotnet add package NetHacksPack.Hosting.Abstractions
 ```
