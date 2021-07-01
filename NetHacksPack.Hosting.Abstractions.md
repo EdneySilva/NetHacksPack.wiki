@@ -1,5 +1,3 @@
-﻿NetHacksPack.Hosting.Abstractions
-=====================
 This package contains the abstractions from providers to help build feature to background services applications
 
 ### Providers
