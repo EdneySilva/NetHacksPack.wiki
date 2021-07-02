@@ -171,4 +171,4 @@ public class MyEventBus
 }
 ```
 
-**IEventBusManager** - 
+**IEventBusManager** - this interface should be used to implement the main managments to the eventbus infrastructure, in the current version only the errors are being managed
