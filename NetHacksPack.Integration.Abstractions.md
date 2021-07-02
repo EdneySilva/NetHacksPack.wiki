@@ -145,4 +145,15 @@ public string WriteMessage(MyMessage message, IMessageChannel channel)
 ```
 The method responsible to serialize the message contains a generic parameter called TPublishChannel, use it to pass an object that can handle custom configurations to the channel
 
+**IEventBusErrorHandle** - shis interface should be used to implement handler to the errors occurred into the EventBus
 
+```csharp
+public class GenericEventBusErrorHandlers : IEventBusErrorHandle
+{
+   public Task Handle(EventBusError busError)
+   {
+      Console.WriteLine(busErrors.Details);
+      return Task.Complete;
+   }
+}
+```
