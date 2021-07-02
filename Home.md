@@ -38,6 +38,17 @@ See the [official documentation](https://github.com/EdneySilva/NetHacksPack/wiki
 ```ps
 dotnet add package NetHacksPack.Data.Linq.EF
 ```  
+
+### .NET NetHacksPack.Integration.Abstractions
+---
+This package contains the abstractions from providers to help build integrations with different applications using a EventBus channnel interface.
+
+See the [official documentation](https://github.com/EdneySilva/NetHacksPack/wiki/NetHacksPack.Integration.Abstractions)
+```ps
+dotnet add package NetHacksPack.Integration.Abstractions
+```
+---
+
 ### .NET NetHacksPack.Hosting.Abstractions
 ---
 This package contains definitions for abstractions that can be usefull to create background hosts (also know as windows|linux - services).
@@ -121,15 +132,6 @@ dotnet add package NetHacksPack.Hosting.Web.IIS
 | Package |  Version | Popularity |
 | ------- | ----- | ----- |
 | `NetHacksPack.Hosting.Web.IIS` | [![NuGet](https://img.shields.io/nuget/v/NetHacksPack.Hosting.Web.IIS.svg)](https://nuget.org/packages/NetHacksPack.Hosting.Web.IIS) | [![Nuget](https://img.shields.io/nuget/dt/NetHacksPack.Hosting.Web.IIS.svg)](https://nuget.org/packages/NetHacksPack.Hosting.Web.IIS.svg) |
-
-
-### .NET NetHacksPack.Integration.Abstractions
----
-n/a
-```
-dotnet add package NetHacksPack.Integration.Abstractions
-```
----
 
 | Package |  Version | Popularity |
 | ------- | ----- | ----- |
