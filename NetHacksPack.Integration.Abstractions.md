@@ -98,6 +98,7 @@ public class PaymentGatwayApiController : Controller
       this.eventBus = eventBus;
    }
    
+   [HttpPost]
    public async Task<IActionResult> Post([FromBody] CreditCardMessage message)
    {
       await this.eventBus.PublishAsync(new PaymentApprovedEvent(message.Value, message.OrderId);
@@ -105,4 +106,40 @@ public class PaymentGatwayApiController : Controller
    }
 }
 ```
+## Provided Interfaces
 
+Besides the interface IEventBus described above, this package provides a set of interfaces that should be used to implement the custom eventbus infrastructure.
+
+**IConnectionProvider** - this inferface should be used to implement the connection option provider, as for exemple, custom options, connection strings.
+
+```csharp
+public void ConnectToSomewhere(IConnectionProvider<MyConnectionOptions> options)
+{
+   var option = options.GetConnection("myconfigurations");
+   var server = option.ServerName;
+   var user = option.User;
+   var password = option.Password;
+   // do something with the options
+}
+```
+**IMessageReader** - this interface should be used to implement the message reader, so here you can use to handle a json, a serialized byte, a splited messages or wherelse you want.
+
+```csharp
+public MyMessage ReadMessage(string json)
+{
+   IMessageReader reader = new MyCustomJsonMessageReader(json);
+   var myMessage = reader.Read<MyMessage>();
+   return myMessage;
+}
+
+```
+**IMessageWriter** - this interface should be used to implement the message writer, so here you can use to handle how to serialize a message as a json, byte array, or a splited message
+
+```csharp
+public string WriteMessage(MyMessage message, IMessageChannel channel)
+{
+   IMessageWriter writer = newq MyCustomJsonMessageWriter();
+   string json = writer.Write(channel, message);
+   return json;
+}
+```
