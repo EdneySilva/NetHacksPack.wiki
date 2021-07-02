@@ -133,7 +133,7 @@ public MyMessage ReadMessage(string json)
 }
 
 ```
-**IMessageWriter** - this interface should be used to implement the message writer, so here you can use to handle how to serialize a message as a json, byte array, or a splited message
+**IMessageWriter** - this interface should be used to implement the message writer, so here you can use to handle how to serialize a message as a json, byte array, or a splited message.
 
 ```csharp
 public string WriteMessage(MyMessage message, IMessageChannel channel)
@@ -143,3 +143,6 @@ public string WriteMessage(MyMessage message, IMessageChannel channel)
    return json;
 }
 ```
+The method responsible to serialize the message contains a generic parameter called TPublishChannel, use it to pass an object that can handle custom configurations to the channel
+
+
