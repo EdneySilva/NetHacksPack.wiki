@@ -187,4 +187,6 @@ public class MyEventBus
 }
 ```
 
-**ISubscription** - this interface should be used to implement the first layer to handle the message receivement.
+**ISubscription** - this interface should be used to implement the first layer to handle the message receivement. Use it to customize the subscription and change the message handler.
+
+**ISubscriptionManager** - this interface should implement the infrastructure to manage the subscriptions and receive them.
