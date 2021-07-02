@@ -171,4 +171,20 @@ public class MyEventBus
 }
 ```
 
-**IEventBusManager** - this interface should be used to implement the main managments to the eventbus infrastructure, in the current version only the errors are being managed
+**IEventBusManager** - this interface should be used to implement the main managments to the eventbus infrastructure, in the current version only the errors are being managed.
+
+**IEventBusPublisher** - this interface should be used to implement the features to publish a message on the bus
+
+```csharp
+public class MyEventBus
+{
+   private readonly IEventBusPublisher publisher;
+   
+   public void Publis(Event @event)
+   {
+      publisher.Send(@event);
+   }
+}
+```
+
+**ISubscription** - this interface should be used to implement the first layer to handle the message receivement.
